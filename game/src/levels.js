@@ -160,9 +160,10 @@ export const LEVELS = [
       // corn and used to print straight through the label at (480,60).
       { x: 480, y: 115, label: 'PANTRY' },
       { x: 480, y: 390, label: 'OVEN ROW' },
-      // DINING TABLE sat on Gus's bottom patrol row (y=560) — he walked
-      // across the label; moved up between the patrol rows.
-      { x: 700, y: 520, label: 'DINING TABLE' },
+      // DINING TABLE back on y=560: y=520 put the label on top of the oven
+      // rect (dark on dark, half invisible). On the patrol row Gus walks
+      // across it sometimes — floor paint, acceptable.
+      { x: 700, y: 560, label: 'DINING TABLE' },
     ],
     corn: [{ x: 860, y: 300 }, { x: 120, y: 300 }, { x: 480, y: 90 }],
     feathers: FEATHER_SPOTS_L3.map(([x, y]) => ({ x, y })),
